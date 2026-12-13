@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: verdana, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+#container{
+    width: 1000px;
+    font-size: 90%;
+    margin: 0 auto;
+}
+
+#header{
+    padding: 10px;
+    height: 75px;
+    border: #0000ff dashed 1px;
+    background-color: #99ccff;
+}
+
+#header h1{
+    display: block;
+    width: 815px;
+    height: 110px;
+    padding: 10px;
+    color: #003399;
+    font-family: 'trebuchet ms', Helvetica, arial, sans-serif;
+}
+
+#sidebar{
+    border: #0000ff dashed 1px;
+    margin-top: 10px;
+    width: 150px;
+    float: left;
+    background-color: #99ccff;
+}
+
+#sidebar h3
+{
+    color: #993300;
+    padding-left: 10px;
+    font-family: 'trebuchet ms', helvetica, arial, sans-serif;
+}
+
+ul#navmenu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+ul#navmenu li{
+    margin-bottom: 5px;
+}
+
+ul#navmenu a {
+    cursor: pointer;
+    display: block;
+    width: auto;
+    height: auto;
+    background-color: #003366;
+    padding: 5px 5px 3px;
+    text-align: left;
+    text-decoration: none;
+    color: #eecc99
+}
+
+ul#navmenu a:hover, ul#menu a:focus, ul#navname a:active {
+    background-color: #333;
+    color: #fff;
+}
+
+ul#navmenu a.selected, ul#navmenu a.selected:hover,
+ul#navmenu a.selected:focus, ul#navmenu a.selected:active{
+    background-color: #386088;
+    color: #fff;
+}
+
+ul#navmenu a.selected{
+    text-align: right;
+    cursor: default;
+}
+
+#page{
+    border: #0000ff dashed 1px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding: 10px;
+    width: 840px;
+    float: left;
+}
+
+#page h2{
+    color: #993300;
+    font-family: 'trebuchet ms', helvetica, arial, sans-serif;
+}
+
+img{
+    border: none;
+}
+
+#clear{
+    clear: both;
+}
+
+#footer{
+    border: #0000ff dashed 1px;
+    margin-top: 10px;
+    text-align: center;
+    background-color: #99ccff;
+}
+
+/* Styling Form Login di Bawah Navigasi / Cari Data */
+#login {
+    margin-top: 15px;
+    padding: 10px;
+    border-top: #0000ff dashed 1px;
+}
+
+#login form {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    color: #003399;
+}
+
+#login input[type="text"],
+#login input[type="password"] {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #0000ff;
+    font-size: 11px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+#login input[type="submit"] {
+    display: inline-block;
+    background-color: #003366;
+    color: #eecc11;
+    border: 1px solid #002244;
+    padding: 5px 14px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+#login input[type="submit"]:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+
